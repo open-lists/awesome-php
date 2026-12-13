@@ -1,1 +1,142 @@
-{}
+{
+  "api-platform": {
+    "id": 36,
+    "url": "https://katalog.nks-hub.cz/en/entries/api-platform"
+  },
+  "apitte": {
+    "id": 37,
+    "url": "https://katalog.nks-hub.cz/en/entries/apitte"
+  },
+  "cakephp": {
+    "id": 38,
+    "url": "https://katalog.nks-hub.cz/en/entries/cakephp"
+  },
+  "composer": {
+    "id": 39,
+    "url": "https://katalog.nks-hub.cz/en/entries/composer"
+  },
+  "contributte-datagrid": {
+    "id": 40,
+    "url": "https://katalog.nks-hub.cz/en/entries/contributte-datagrid"
+  },
+  "deployer": {
+    "id": 41,
+    "url": "https://katalog.nks-hub.cz/en/entries/deployer"
+  },
+  "doctrine-orm": {
+    "id": 42,
+    "url": "https://katalog.nks-hub.cz/en/entries/doctrine-orm"
+  },
+  "guzzle": {
+    "id": 43,
+    "url": "https://katalog.nks-hub.cz/en/entries/guzzle"
+  },
+  "laravel": {
+    "id": 44,
+    "url": "https://katalog.nks-hub.cz/en/entries/laravel"
+  },
+  "latte": {
+    "id": 45,
+    "url": "https://katalog.nks-hub.cz/en/entries/latte"
+  },
+  "naja": {
+    "id": 46,
+    "url": "https://katalog.nks-hub.cz/en/entries/naja"
+  },
+  "nette": {
+    "id": 56,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette"
+  },
+  "nette-ares": {
+    "id": 47,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-ares"
+  },
+  "nette-bankid": {
+    "id": 48,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-bankid"
+  },
+  "nette-cloudflare-r2": {
+    "id": 49,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-cloudflare-r2"
+  },
+  "nette-database": {
+    "id": 50,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-database"
+  },
+  "nette-forms": {
+    "id": 51,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-forms"
+  },
+  "nette-markdown": {
+    "id": 52,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-markdown"
+  },
+  "nette-ruian": {
+    "id": 53,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-ruian"
+  },
+  "nette-sso": {
+    "id": 54,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-sso"
+  },
+  "nette-tester": {
+    "id": 55,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette-tester"
+  },
+  "nettrine-orm": {
+    "id": 57,
+    "url": "https://katalog.nks-hub.cz/en/entries/nettrine-orm"
+  },
+  "nextras-orm": {
+    "id": 58,
+    "url": "https://katalog.nks-hub.cz/en/entries/nextras-orm"
+  },
+  "pest": {
+    "id": 59,
+    "url": "https://katalog.nks-hub.cz/en/entries/pest"
+  },
+  "php-cs-fixer": {
+    "id": 60,
+    "url": "https://katalog.nks-hub.cz/en/entries/php-cs-fixer"
+  },
+  "php-spx": {
+    "id": 61,
+    "url": "https://katalog.nks-hub.cz/en/entries/spx"
+  },
+  "phpstan": {
+    "id": 62,
+    "url": "https://katalog.nks-hub.cz/en/entries/phpstan"
+  },
+  "phpunit": {
+    "id": 63,
+    "url": "https://katalog.nks-hub.cz/en/entries/phpunit"
+  },
+  "plates": {
+    "id": 64,
+    "url": "https://katalog.nks-hub.cz/en/entries/plates"
+  },
+  "rector": {
+    "id": 65,
+    "url": "https://katalog.nks-hub.cz/en/entries/rector"
+  },
+  "slim": {
+    "id": 66,
+    "url": "https://katalog.nks-hub.cz/en/entries/slim"
+  },
+  "symfony": {
+    "id": 67,
+    "url": "https://katalog.nks-hub.cz/en/entries/symfony"
+  },
+  "tracy": {
+    "id": 68,
+    "url": "https://katalog.nks-hub.cz/en/entries/tracy"
+  },
+  "twig": {
+    "id": 69,
+    "url": "https://katalog.nks-hub.cz/en/entries/twig"
+  },
+  "xdebug": {
+    "id": 70,
+    "url": "https://katalog.nks-hub.cz/en/entries/xdebug"
+  }
+}
