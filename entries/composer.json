@@ -1,0 +1,16 @@
+{
+  "name": "Composer",
+  "url": "https://getcomposer.org",
+  "repository": "https://github.com/composer/composer",
+  "description": "Dependency manager for PHP that resolves package versions, installs them from Packagist or private repositories and generates an autoloader.",
+  "kind": "software",
+  "section": "tools",
+  "tags": [
+    "php",
+    "package-manager"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

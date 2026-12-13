@@ -1,0 +1,13 @@
+{
+  "name": "Plates",
+  "url": "https://platesphp.com",
+  "repository": "https://github.com/thephpleague/plates",
+  "description": "Template system that uses plain PHP as its template language and adds layouts, sections, escaping helpers and extensions.",
+  "kind": "software",
+  "section": "templating",
+  "tags": [
+    "php",
+    "templating"
+  ],
+  "license": "MIT"
+}

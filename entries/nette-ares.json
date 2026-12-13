@@ -1,0 +1,15 @@
+{
+  "name": "Nette ARES",
+  "url": "https://nks-hub.cz/reference/repo-nette-ares",
+  "repository": "https://github.com/nks-hub/nette-ares",
+  "description": "Nette DI extension that looks up Czech companies in the ARES business register by registration number or name and caches the results.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "api-client",
+    "czech"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nextras ORM",
+  "url": "https://nextras.org/orm",
+  "repository": "https://github.com/nextras/orm",
+  "description": "Object-relational mapper for PHP with entities, repositories and collections that loads relationships in batches and ships a Nette extension.",
+  "kind": "software",
+  "section": "databases",
+  "tags": [
+    "php",
+    "database",
+    "orm",
+    "nette"
+  ],
+  "license": "MIT"
+}

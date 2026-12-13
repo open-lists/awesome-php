@@ -1,0 +1,14 @@
+{
+  "name": "Laravel",
+  "url": "https://laravel.com",
+  "repository": "https://github.com/laravel/framework",
+  "description": "PHP framework that ships the Eloquent ORM, Blade templates, queues, scheduled tasks, event broadcasting and the Artisan command line.",
+  "kind": "software",
+  "section": "laravel",
+  "tags": [
+    "php",
+    "laravel",
+    "framework"
+  ],
+  "license": "MIT"
+}

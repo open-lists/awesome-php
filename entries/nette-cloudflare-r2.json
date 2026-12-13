@@ -1,0 +1,15 @@
+{
+  "name": "Nette Cloudflare R2",
+  "url": "https://nks-hub.cz/reference/repo-nette-cloudflare-r2",
+  "repository": "https://github.com/nks-hub/nette-cloudflare-r2",
+  "description": "Nette DI extension and PHP client for Cloudflare R2 with uploads, multipart transfers, presigned URLs, lifecycle rules and a Tracy panel.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "cloud-storage",
+    "cloudflare"
+  ],
+  "license": "MIT"
+}

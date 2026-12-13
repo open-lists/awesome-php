@@ -1,0 +1,14 @@
+{
+  "name": "Tracy",
+  "url": "https://tracy.nette.org",
+  "repository": "https://github.com/nette/tracy",
+  "description": "Debugging tool for PHP with an error screen showing source code and call stack, a debug bar with panels, variable dumps and error logging in production.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "debugging"
+  ],
+  "license": "BSD-3-Clause"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Xdebug",
+  "url": "https://xdebug.org",
+  "repository": "https://github.com/xdebug/xdebug",
+  "description": "PHP extension for step debugging from an IDE, stack traces, profiling into Cachegrind files, code coverage and function traces.",
+  "kind": "software",
+  "section": "debugging",
+  "tags": [
+    "php",
+    "debugging",
+    "profiling"
+  ],
+  "license": "Xdebug-1.03",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

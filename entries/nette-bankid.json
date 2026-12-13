@@ -1,0 +1,16 @@
+{
+  "name": "Nette BankID",
+  "url": "https://nks-hub.cz/reference/repo-nette-bankid",
+  "repository": "https://github.com/nks-hub/nette-bankid",
+  "description": "Nette DI extension for signing users in with Czech BankID over OAuth2 and OpenID Connect, with PKCE, state and nonce checks and a Tracy panel.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "authentication",
+    "oauth",
+    "czech"
+  ],
+  "license": "MIT"
+}

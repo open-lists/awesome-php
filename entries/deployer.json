@@ -1,0 +1,16 @@
+{
+  "name": "Deployer",
+  "url": "https://deployer.org",
+  "repository": "https://github.com/deployphp/deployer",
+  "description": "Deployment tool written in PHP that runs recipes over SSH and switches releases through symlinked directories, with rollback to earlier releases.",
+  "kind": "software",
+  "section": "tools",
+  "tags": [
+    "php",
+    "deployment"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Awesome PHP",
+  "tagline": "Open-source PHP frameworks, libraries and tools, with the Nette ecosystem covered in depth.",
+  "scope": "Maintained open-source PHP frameworks, libraries and developer tools with a public repository and an open-source licence. Each entry is a project people install or run. Out of scope: tutorials, books, paid or closed-source products, abandoned packages, application skeletons and complete applications such as CMS or e-commerce systems.",
+  "requiresOpenSource": true,
+  "catalogCategory": "cat_development",
+  "sections": [
+    {
+      "id": "nette",
+      "title": "Nette",
+      "description": "The Nette framework, its standalone packages, Contributte and other packages built for Nette."
+    },
+    {
+      "id": "symfony",
+      "title": "Symfony",
+      "description": "The Symfony framework and bundles built for it."
+    },
+    {
+      "id": "laravel",
+      "title": "Laravel",
+      "description": "The Laravel framework and packages built for it."
+    },
+    {
+      "id": "frameworks",
+      "title": "Other frameworks",
+      "description": "Full-stack and micro frameworks outside the three ecosystems above."
+    },
+    {
+      "id": "templating",
+      "title": "Templating",
+      "description": "Template engines that are not tied to one framework. Latte is listed under Nette."
+    },
+    {
+      "id": "databases",
+      "title": "Databases and ORM",
+      "description": "Database layers, object-relational mappers and query builders."
+    },
+    {
+      "id": "testing",
+      "title": "Testing",
+      "description": "Test frameworks and runners."
+    },
+    {
+      "id": "static-analysis",
+      "title": "Static analysis and code quality",
+      "description": "Static analysers, automated refactoring and coding standard tools."
+    },
+    {
+      "id": "debugging",
+      "title": "Debugging and profiling",
+      "description": "Debuggers and profilers. Tracy is listed under Nette."
+    },
+    {
+      "id": "http-api",
+      "title": "HTTP and API",
+      "description": "HTTP clients and frameworks for building APIs."
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "description": "Dependency management, build and deployment tools."
+    }
+  ]
+}

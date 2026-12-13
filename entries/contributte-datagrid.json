@@ -1,0 +1,14 @@
+{
+  "name": "Contributte Datagrid",
+  "url": "https://contributte.org/packages/contributte/datagrid/",
+  "repository": "https://github.com/contributte/datagrid",
+  "description": "Data grid component for Nette with sorting, filtering, pagination, inline editing, exports and data sources for Doctrine, Nextras ORM, Dibi and Nette Database.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "ui-components"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Latte",
+  "url": "https://latte.nette.org",
+  "repository": "https://github.com/nette/latte",
+  "description": "Template engine for PHP that compiles templates to PHP code and escapes output according to the HTML, JavaScript or CSS context it is printed in.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "templating"
+  ],
+  "license": "BSD-3-Clause"
+}

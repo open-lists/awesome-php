@@ -1,0 +1,16 @@
+{
+  "name": "PHPUnit",
+  "url": "https://phpunit.de",
+  "repository": "https://github.com/sebastianbergmann/phpunit",
+  "description": "Unit testing framework for PHP with assertions, data providers, test doubles and code coverage reports.",
+  "kind": "software",
+  "section": "testing",
+  "tags": [
+    "php",
+    "testing"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "cli"
+  ]
+}

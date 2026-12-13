@@ -1,0 +1,14 @@
+{
+  "name": "Symfony",
+  "url": "https://symfony.com",
+  "repository": "https://github.com/symfony/symfony",
+  "description": "PHP framework and a set of decoupled components for HTTP handling, routing, dependency injection, console commands, forms and messaging.",
+  "kind": "software",
+  "section": "symfony",
+  "tags": [
+    "php",
+    "symfony",
+    "framework"
+  ],
+  "license": "MIT"
+}

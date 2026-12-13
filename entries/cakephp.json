@@ -1,0 +1,13 @@
+{
+  "name": "CakePHP",
+  "url": "https://cakephp.org",
+  "repository": "https://github.com/cakephp/cakephp",
+  "description": "PHP framework built around naming conventions, with its own ORM, validation, database migrations and the Bake console for code generation.",
+  "kind": "software",
+  "section": "frameworks",
+  "tags": [
+    "php",
+    "framework"
+  ],
+  "license": "MIT"
+}

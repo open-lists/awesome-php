@@ -1,0 +1,17 @@
+{
+  "name": "SPX",
+  "url": "https://github.com/NoiseByNorthwest/php-spx",
+  "repository": "https://github.com/NoiseByNorthwest/php-spx",
+  "description": "Profiling extension for PHP with a built-in web interface that shows timelines and flame graphs and needs no changes to application code.",
+  "kind": "software",
+  "section": "debugging",
+  "tags": [
+    "php",
+    "profiling"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "linux",
+    "macos"
+  ]
+}

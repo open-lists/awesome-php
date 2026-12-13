@@ -1,0 +1,16 @@
+{
+  "name": "Pest",
+  "url": "https://pestphp.com",
+  "repository": "https://github.com/pestphp/pest",
+  "description": "Testing framework for PHP built on PHPUnit with a function-based syntax, an expectation API, architecture tests and parallel runs.",
+  "kind": "software",
+  "section": "testing",
+  "tags": [
+    "php",
+    "testing"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

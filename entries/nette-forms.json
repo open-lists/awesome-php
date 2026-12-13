@@ -1,0 +1,14 @@
+{
+  "name": "Nette Forms",
+  "url": "https://doc.nette.org/en/forms",
+  "repository": "https://github.com/nette/forms",
+  "description": "Form library for PHP where fields and validation rules are defined once and checked both on the server and in the browser by a bundled script.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "forms"
+  ],
+  "license": "BSD-3-Clause"
+}

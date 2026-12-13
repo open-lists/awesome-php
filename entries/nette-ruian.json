@@ -1,0 +1,15 @@
+{
+  "name": "Nette RUIAN",
+  "url": "https://nks-hub.cz/reference/repo-nette-ruian",
+  "repository": "https://github.com/nks-hub/nette-ruian",
+  "description": "Nette DI extension and PHP client for the Czech RUIAN address registry with address validation, municipality search and lookup of address points by region.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "api-client",
+    "czech"
+  ],
+  "license": "MIT"
+}

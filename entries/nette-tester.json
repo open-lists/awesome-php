@@ -1,0 +1,17 @@
+{
+  "name": "Nette Tester",
+  "url": "https://tester.nette.org",
+  "repository": "https://github.com/nette/tester",
+  "description": "Unit testing tool for PHP that runs every test file in its own process, executes them in parallel and reports code coverage.",
+  "kind": "software",
+  "section": "testing",
+  "tags": [
+    "php",
+    "nette",
+    "testing"
+  ],
+  "license": "BSD-3-Clause",
+  "platforms": [
+    "cli"
+  ]
+}

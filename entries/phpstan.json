@@ -1,0 +1,16 @@
+{
+  "name": "PHPStan",
+  "url": "https://phpstan.org",
+  "repository": "https://github.com/phpstan/phpstan",
+  "description": "Static analyser for PHP that finds type errors and dead code without running the program, with rule levels and extensions for frameworks.",
+  "kind": "software",
+  "section": "static-analysis",
+  "tags": [
+    "php",
+    "static-analysis"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

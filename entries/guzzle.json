@@ -1,0 +1,13 @@
+{
+  "name": "Guzzle",
+  "url": "https://docs.guzzlephp.org/en/stable/",
+  "repository": "https://github.com/guzzle/guzzle",
+  "description": "HTTP client for PHP with synchronous and asynchronous requests, a middleware stack and PSR-7 and PSR-18 compatibility.",
+  "kind": "software",
+  "section": "http-api",
+  "tags": [
+    "php",
+    "api-client"
+  ],
+  "license": "MIT"
+}

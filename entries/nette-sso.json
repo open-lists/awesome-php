@@ -1,0 +1,15 @@
+{
+  "name": "Nette SSO",
+  "url": "https://nks-hub.cz/reference/repo-nette-sso",
+  "repository": "https://github.com/nks-hub/nette-sso",
+  "description": "Nette DI extension for OAuth2 and OpenID Connect login with PKCE, state and nonce checks and mapping of identity provider groups to roles.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "authentication",
+    "oauth"
+  ],
+  "license": "MIT"
+}

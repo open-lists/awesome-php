@@ -1,0 +1,16 @@
+{
+  "name": "PHP CS Fixer",
+  "url": "https://cs.symfony.com",
+  "repository": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer",
+  "description": "Command-line tool that reformats PHP code to a chosen coding standard such as PER-CS or the Symfony style, with configurable rule sets.",
+  "kind": "software",
+  "section": "static-analysis",
+  "tags": [
+    "php",
+    "formatter"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

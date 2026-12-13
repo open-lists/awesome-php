@@ -1,0 +1,16 @@
+{
+  "name": "Rector",
+  "url": "https://getrector.com",
+  "repository": "https://github.com/rectorphp/rector",
+  "description": "Command-line tool that upgrades code to newer PHP versions, migrates between framework versions and applies automated refactorings from rule sets.",
+  "kind": "software",
+  "section": "static-analysis",
+  "tags": [
+    "php",
+    "refactoring"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "cli"
+  ]
+}

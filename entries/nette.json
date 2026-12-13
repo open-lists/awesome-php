@@ -1,0 +1,14 @@
+{
+  "name": "Nette",
+  "url": "https://nette.org",
+  "repository": "https://github.com/nette/nette",
+  "description": "PHP web framework made of standalone packages covering presenters, routing, forms, dependency injection, caching and security.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "framework"
+  ],
+  "license": "BSD-3-Clause"
+}

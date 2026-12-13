@@ -1,0 +1,13 @@
+{
+  "name": "Slim",
+  "url": "https://www.slimframework.com",
+  "repository": "https://github.com/slimphp/Slim",
+  "description": "PHP micro framework with a router, PSR-7 requests and responses, PSR-15 middleware and support for any PSR-11 dependency injection container.",
+  "kind": "software",
+  "section": "frameworks",
+  "tags": [
+    "php",
+    "framework"
+  ],
+  "license": "MIT"
+}

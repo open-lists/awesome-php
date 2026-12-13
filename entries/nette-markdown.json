@@ -1,0 +1,14 @@
+{
+  "name": "Nette Markdown",
+  "url": "https://nks-hub.cz/reference/repo-nette-markdown",
+  "repository": "https://github.com/nks-hub/nette-markdown",
+  "description": "Nette DI extension that registers league/commonmark as a service and adds a markdown filter to Latte, with GitHub Flavored Markdown enabled and raw HTML stripped.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "markdown"
+  ],
+  "license": "MIT"
+}

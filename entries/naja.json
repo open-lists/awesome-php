@@ -1,0 +1,14 @@
+{
+  "name": "Naja",
+  "url": "https://naja.js.org",
+  "repository": "https://github.com/naja-js/naja",
+  "description": "JavaScript client library for AJAX in Nette applications that redraws snippets, submits forms and links, and keeps browser history in sync.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "nette",
+    "javascript",
+    "ajax"
+  ],
+  "license": "MIT"
+}

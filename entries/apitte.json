@@ -1,0 +1,15 @@
+{
+  "name": "Apitte",
+  "url": "https://contributte.org/packages/contributte/apitte/",
+  "repository": "https://github.com/contributte/apitte",
+  "description": "Library for building REST APIs on Nette with attribute-based routing, request mapping, content negotiation and OpenAPI schema generation.",
+  "kind": "software",
+  "section": "nette",
+  "tags": [
+    "php",
+    "nette",
+    "api",
+    "openapi"
+  ],
+  "license": "MIT"
+}

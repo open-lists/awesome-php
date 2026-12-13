@@ -1,0 +1,16 @@
+{
+  "name": "API Platform",
+  "url": "https://api-platform.com",
+  "repository": "https://github.com/api-platform/api-platform",
+  "description": "Framework for REST and GraphQL APIs on Symfony or Laravel that derives endpoints, OpenAPI documentation and an admin interface from PHP classes.",
+  "kind": "software",
+  "section": "http-api",
+  "tags": [
+    "php",
+    "api",
+    "openapi",
+    "symfony",
+    "laravel"
+  ],
+  "license": "MIT"
+}

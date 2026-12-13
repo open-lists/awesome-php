@@ -1,0 +1,13 @@
+{
+  "name": "Twig",
+  "url": "https://twig.symfony.com",
+  "repository": "https://github.com/twigphp/Twig",
+  "description": "Template engine for PHP with template inheritance, automatic output escaping, a sandbox mode and extensible tags, filters and functions.",
+  "kind": "software",
+  "section": "templating",
+  "tags": [
+    "php",
+    "templating"
+  ],
+  "license": "BSD-3-Clause"
+}
