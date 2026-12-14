@@ -5,6 +5,9 @@
   "description": "Framework for REST and GraphQL APIs on Symfony or Laravel that derives endpoints, OpenAPI documentation and an admin interface from PHP classes.",
   "kind": "software",
   "section": "http-api",
+  "alsoIn": [
+    "cat_development_frameworks"
+  ],
   "tags": [
     "php",
     "symfony",
