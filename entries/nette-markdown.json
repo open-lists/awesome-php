@@ -15,7 +15,11 @@
   "images": [
     {
       "file": "conversion.webp",
-      "alt": "Terminal with a Markdown file and the HTML made from it, without its script and unsafe link"
+      "alt": {
+        "en": "Terminal with a Markdown file and the HTML made from it, without its script and unsafe link",
+        "cs": "Terminál se souborem v Markdownu a výsledným HTML, ve kterém chybí skript i nebezpečný odkaz",
+        "sk": "Terminál so súborom v Markdowne a výsledným HTML, v ktorom chýba skript aj nebezpečný odkaz"
+      }
     }
   ]
 }

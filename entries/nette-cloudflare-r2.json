@@ -16,7 +16,11 @@
   "images": [
     {
       "file": "storage-operations.webp",
-      "alt": "Terminal with an upload, a signed address, a multipart upload and a deletion against a local S3 server"
+      "alt": {
+        "en": "Terminal with an upload, a signed address, a multipart upload and a deletion against a local S3 server",
+        "cs": "Terminál s nahráním souboru, podepsanou adresou, nahráváním po částech a mazáním na místním serveru S3",
+        "sk": "Terminál s nahraním súboru, podpísanou adresou, nahrávaním po častiach a mazaním na miestnom serveri S3"
+      }
     }
   ]
 }

@@ -16,7 +16,11 @@
   "images": [
     {
       "file": "sandbox.webp",
-      "alt": "Terminal with the parameters of a BankID sandbox sign-in and a request refused for a foreign state"
+      "alt": {
+        "en": "Terminal with the parameters of a BankID sandbox sign-in and a request refused for a foreign state",
+        "cs": "Terminál s parametry přihlášení v testovacím prostředí BankID a požadavkem odmítnutým kvůli cizí hodnotě state",
+        "sk": "Terminál s parametrami prihlásenia v testovacom prostredí BankID a požiadavkou odmietnutou pre cudziu hodnotu state"
+      }
     }
   ]
 }

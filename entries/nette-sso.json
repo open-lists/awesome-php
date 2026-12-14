@@ -16,7 +16,11 @@
   "images": [
     {
       "file": "sign-in.webp",
-      "alt": "Terminal with the parameters of an OpenID Connect sign-in and roles derived from user groups"
+      "alt": {
+        "en": "Terminal with the parameters of an OpenID Connect sign-in and roles derived from user groups",
+        "cs": "Terminál s parametry přihlášení přes OpenID Connect a rolemi odvozenými ze skupin uživatele",
+        "sk": "Terminál s parametrami prihlásenia cez OpenID Connect a rolami odvodenými zo skupín používateľa"
+      }
     }
   ]
 }

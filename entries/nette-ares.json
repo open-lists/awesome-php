@@ -15,7 +15,11 @@
   "images": [
     {
       "file": "lookup.webp",
-      "alt": "Terminal with a company found in ARES by its registration number, a cached lookup and a search by name"
+      "alt": {
+        "en": "Terminal with a company found in ARES by its registration number, a cached lookup and a search by name",
+        "cs": "Terminál s údaji subjektu nalezeného v ARES podle IČO, opakovaným dotazem z mezipaměti a hledáním podle názvu",
+        "sk": "Terminál s údajmi subjektu nájdeného v ARES podľa IČO, opakovaným dopytom z vyrovnávacej pamäte a hľadaním podľa názvu"
+      }
     }
   ]
 }

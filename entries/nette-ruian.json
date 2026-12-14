@@ -16,7 +16,11 @@
   "images": [
     {
       "file": "address-check.webp",
-      "alt": "Terminal with checked addresses, one of them misspelled, and lists of municipalities and streets"
+      "alt": {
+        "en": "Terminal with checked addresses, one of them misspelled, and lists of municipalities and streets",
+        "cs": "Terminál s ověřenými adresami, z nichž jedna má překlep, a seznamy obcí a ulic",
+        "sk": "Terminál s overenými adresami, z ktorých jedna má preklep, a zoznamami obcí a ulíc"
+      }
     }
   ]
 }
