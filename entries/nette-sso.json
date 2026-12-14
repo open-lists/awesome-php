@@ -12,5 +12,11 @@
     "oauth",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "sign-in.webp",
+      "alt": "Terminal with the parameters of an OpenID Connect sign-in and roles derived from user groups"
+    }
+  ]
 }

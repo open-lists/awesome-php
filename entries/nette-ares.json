@@ -11,5 +11,11 @@
     "open-data",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "lookup.webp",
+      "alt": "Terminal with a company found in ARES by its registration number, a cached lookup and a search by name"
+    }
+  ]
 }

@@ -12,5 +12,11 @@
     "cloud-storage",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "storage-operations.webp",
+      "alt": "Terminal with an upload, a signed address, a multipart upload and a deletion against a local S3 server"
+    }
+  ]
 }

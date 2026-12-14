@@ -11,5 +11,11 @@
     "markdown",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "conversion.webp",
+      "alt": "Terminal with a Markdown file and the HTML made from it, without its script and unsafe link"
+    }
+  ]
 }

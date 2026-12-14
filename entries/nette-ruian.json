@@ -12,5 +12,11 @@
     "maps",
     "czech"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "images": [
+    {
+      "file": "address-check.webp",
+      "alt": "Terminal with checked addresses, one of them misspelled, and lists of municipalities and streets"
+    }
+  ]
 }
