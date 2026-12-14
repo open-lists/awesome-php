@@ -5,10 +5,13 @@
   "description": "Debugging tool for PHP with an error screen showing source code and call stack, a debug bar with panels, variable dumps and error logging in production.",
   "kind": "software",
   "section": "nette",
+  "catalogCategory": "cat_development_testing",
   "tags": [
     "php",
     "nette",
-    "debugging"
+    "debugging",
+    "logging",
+    "czech"
   ],
   "license": "BSD-3-Clause"
 }

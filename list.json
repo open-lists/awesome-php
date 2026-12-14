@@ -3,7 +3,7 @@
   "tagline": "Open-source PHP frameworks, libraries and tools, with the Nette ecosystem covered in depth.",
   "scope": "Maintained open-source PHP frameworks, libraries and developer tools with a public repository and an open-source licence. Each entry is a project people install or run. Out of scope: tutorials, books, paid or closed-source products, abandoned packages, application skeletons and complete applications such as CMS or e-commerce systems.",
   "requiresOpenSource": true,
-  "catalogCategory": "cat_development",
+  "catalogCategory": "cat_development_frameworks",
   "sections": [
     {
       "id": "nette",
@@ -33,32 +33,38 @@
     {
       "id": "databases",
       "title": "Databases and ORM",
-      "description": "Database layers, object-relational mappers and query builders."
+      "description": "Database layers, object-relational mappers and query builders.",
+      "catalogCategory": "cat_development_databases"
     },
     {
       "id": "testing",
       "title": "Testing",
-      "description": "Test frameworks and runners."
+      "description": "Test frameworks and runners.",
+      "catalogCategory": "cat_development_testing"
     },
     {
       "id": "static-analysis",
       "title": "Static analysis and code quality",
-      "description": "Static analysers, automated refactoring and coding standard tools."
+      "description": "Static analysers, automated refactoring and coding standard tools.",
+      "catalogCategory": "cat_development_quality"
     },
     {
       "id": "debugging",
       "title": "Debugging and profiling",
-      "description": "Debuggers and profilers. Tracy is listed under Nette."
+      "description": "Debuggers and profilers. Tracy is listed under Nette.",
+      "catalogCategory": "cat_development_testing"
     },
     {
       "id": "http-api",
       "title": "HTTP and API",
-      "description": "HTTP clients and frameworks for building APIs."
+      "description": "HTTP clients and frameworks for building APIs.",
+      "catalogCategory": "cat_development_api"
     },
     {
       "id": "tools",
       "title": "Tools",
-      "description": "Dependency management, build and deployment tools."
+      "description": "Dependency management, build and deployment tools.",
+      "catalogCategory": "cat_development_delivery"
     }
   ]
 }

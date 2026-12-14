@@ -7,7 +7,7 @@
   "section": "http-api",
   "tags": [
     "php",
-    "api-client"
+    "http-client"
   ],
   "license": "MIT"
 }

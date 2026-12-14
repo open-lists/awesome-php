@@ -7,9 +7,9 @@
   "section": "databases",
   "tags": [
     "php",
-    "database",
     "orm",
-    "doctrine"
+    "doctrine",
+    "sql"
   ],
   "license": "MIT"
 }

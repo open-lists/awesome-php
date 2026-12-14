@@ -7,7 +7,9 @@
   "section": "static-analysis",
   "tags": [
     "php",
-    "refactoring"
+    "refactoring",
+    "migration",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

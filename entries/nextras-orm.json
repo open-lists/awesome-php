@@ -7,9 +7,10 @@
   "section": "databases",
   "tags": [
     "php",
-    "database",
+    "nette",
     "orm",
-    "nette"
+    "sql",
+    "czech"
   ],
   "license": "MIT"
 }

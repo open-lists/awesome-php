@@ -5,11 +5,13 @@
   "description": "Integration of Doctrine ORM into the Nette dependency injection container, configured in NEON files and shipped with console commands.",
   "kind": "software",
   "section": "nette",
+  "catalogCategory": "cat_development_databases",
   "tags": [
     "php",
     "nette",
     "orm",
-    "doctrine"
+    "doctrine",
+    "czech"
   ],
   "license": "MIT"
 }

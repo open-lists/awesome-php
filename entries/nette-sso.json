@@ -9,7 +9,8 @@
     "php",
     "nette",
     "authentication",
-    "oauth"
+    "oauth",
+    "czech"
   ],
   "license": "MIT"
 }

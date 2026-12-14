@@ -5,11 +5,13 @@
   "description": "Library for building REST APIs on Nette with attribute-based routing, request mapping, content negotiation and OpenAPI schema generation.",
   "kind": "software",
   "section": "nette",
+  "catalogCategory": "cat_development_api",
   "tags": [
     "php",
     "nette",
-    "api",
-    "openapi"
+    "rest",
+    "openapi",
+    "czech"
   ],
   "license": "MIT"
 }

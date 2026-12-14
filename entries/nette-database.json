@@ -5,10 +5,14 @@
   "description": "Database layer for PHP built on PDO, with a query builder called Explorer that loads related rows in batches instead of one query per row.",
   "kind": "software",
   "section": "nette",
+  "catalogCategory": "cat_development_databases",
   "tags": [
     "php",
     "nette",
-    "database"
+    "sql",
+    "mysql",
+    "postgresql",
+    "czech"
   ],
   "license": "BSD-3-Clause"
 }

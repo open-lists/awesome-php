@@ -7,7 +7,8 @@
   "section": "templating",
   "tags": [
     "php",
-    "templating"
+    "templating",
+    "symfony"
   ],
   "license": "BSD-3-Clause"
 }

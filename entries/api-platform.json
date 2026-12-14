@@ -7,10 +7,11 @@
   "section": "http-api",
   "tags": [
     "php",
-    "api",
-    "openapi",
     "symfony",
-    "laravel"
+    "laravel",
+    "rest",
+    "graphql",
+    "openapi"
   ],
   "license": "MIT"
 }

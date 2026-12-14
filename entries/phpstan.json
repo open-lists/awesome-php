@@ -7,7 +7,8 @@
   "section": "static-analysis",
   "tags": [
     "php",
-    "static-analysis"
+    "static-analysis",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [
