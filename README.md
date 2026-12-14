@@ -79,7 +79,7 @@ Test frameworks and runners.
 
 - [Nette Tester](https://katalog.nks-hub.cz/en/entries/nette-tester) - Unit testing tool for PHP that runs every test file in its own process, executes them in parallel and reports code coverage. · [web](https://tester.nette.org) · [repo](https://github.com/nette/tester) ![stars](https://img.shields.io/github/stars/nette/tester?style=flat)
 - [Pest](https://katalog.nks-hub.cz/en/entries/pest) - Testing framework for PHP built on PHPUnit with a function-based syntax, an expectation API, architecture tests and parallel runs. · [web](https://pestphp.com) · [repo](https://github.com/pestphp/pest) ![stars](https://img.shields.io/github/stars/pestphp/pest?style=flat)
-- [PHPUnit](https://katalog.nks-hub.cz/en/entries/phpunit) - Unit testing framework for PHP with assertions, data providers, test doubles and code coverage reports. · [web](https://phpunit.de) · [repo](https://github.com/sebastianbergmann/phpunit) ![stars](https://img.shields.io/github/stars/sebastianbergmann/phpunit?style=flat)
+- [PHPUnit](https://katalog.nks-hub.cz/en/entries/php-unit) - Unit testing framework for PHP with assertions, data providers, test doubles and code coverage reports. · [web](https://phpunit.de) · [repo](https://github.com/sebastianbergmann/phpunit) ![stars](https://img.shields.io/github/stars/sebastianbergmann/phpunit?style=flat)
 
 ## Static analysis and code quality
 
