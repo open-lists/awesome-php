@@ -1,0 +1,142 @@
+{
+  "api-platform": {
+    "stars": 9202,
+    "archived": false
+  },
+  "apitte": {
+    "stars": 64,
+    "archived": false
+  },
+  "cakephp": {
+    "stars": 8794,
+    "archived": false
+  },
+  "composer": {
+    "stars": 29596,
+    "archived": false
+  },
+  "contributte-datagrid": {
+    "stars": 298,
+    "archived": false
+  },
+  "deployer": {
+    "stars": 11129,
+    "archived": false
+  },
+  "doctrine-orm": {
+    "stars": 10170,
+    "archived": false
+  },
+  "guzzle": {
+    "stars": 23441,
+    "archived": false
+  },
+  "laravel": {
+    "stars": 35417,
+    "archived": false
+  },
+  "latte": {
+    "stars": 1293,
+    "archived": false
+  },
+  "naja": {
+    "stars": 113,
+    "archived": false
+  },
+  "nette": {
+    "stars": 1557,
+    "archived": false
+  },
+  "nette-ares": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-bankid": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-cloudflare-r2": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-database": {
+    "stars": 539,
+    "archived": false
+  },
+  "nette-forms": {
+    "stars": 531,
+    "archived": false
+  },
+  "nette-markdown": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-ruian": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-sso": {
+    "stars": 0,
+    "archived": false
+  },
+  "nette-tester": {
+    "stars": 487,
+    "archived": false
+  },
+  "nettrine-orm": {
+    "stars": 59,
+    "archived": false
+  },
+  "nextras-orm": {
+    "stars": 318,
+    "archived": false
+  },
+  "pest": {
+    "stars": 11799,
+    "archived": false
+  },
+  "php-cs-fixer": {
+    "stars": 13581,
+    "archived": false
+  },
+  "php-spx": {
+    "stars": 2648,
+    "archived": false
+  },
+  "phpstan": {
+    "stars": 14180,
+    "archived": false
+  },
+  "phpunit": {
+    "stars": 20068,
+    "archived": false
+  },
+  "plates": {
+    "stars": 1527,
+    "archived": false
+  },
+  "rector": {
+    "stars": 10529,
+    "archived": false
+  },
+  "slim": {
+    "stars": 12271,
+    "archived": false
+  },
+  "symfony": {
+    "stars": 31468,
+    "archived": false
+  },
+  "tracy": {
+    "stars": 1836,
+    "archived": false
+  },
+  "twig": {
+    "stars": 8385,
+    "archived": false
+  },
+  "xdebug": {
+    "stars": 3422,
+    "archived": false
+  }
+}
