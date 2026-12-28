@@ -312,8 +312,9 @@ A maintainer merges the pull request. The `Publish` workflow then sends the list
 [NKS Hub catalog](https://katalog.nks-hub.cz), where the entry gets its own page with the long
 description, the icon as its logo and the images. Catalog editors add the Czech and Slovak text
 there. The bot writes `catalog.lock.json` and regenerates `README.md`, where the project name links
-to the catalog page. Do not edit `README.md` by hand; the next run overwrites it. Long
-descriptions and images are shown in the catalog only.
+to the `url` of the entry and the description is followed by `catalog`, `web` and `repo` links. Do
+not edit `README.md` by hand; the next run overwrites it. Long descriptions and images are shown in
+the catalog only.
 
 Editing the entry file or replacing its description, icon or images later updates the catalog page.
 Deleting the entry file hides the page in the catalog; delete its other files in the same pull
@@ -332,7 +333,7 @@ it to the person it works for, but does not star the repository itself.
 
 If the project is yours and its repository is on GitHub, we recommend adding this badge to its
 README. It links to the project's page in the catalog. After the merge, the address is the `url`
-under the slug in `catalog.lock.json`, the same one the project name links to in `README.md`:
+under the slug in `catalog.lock.json`, the same one the `catalog` link has in `README.md`:
 
 ```markdown
 [![Listed in the NKS Hub catalog](https://img.shields.io/badge/listed%20in-NKS%20Hub%20catalog-101828)](https://katalog.nks-hub.cz/en/entries/tracy)
