@@ -1,6 +1,6 @@
 {
   "api-platform": {
-    "stars": 9205,
+    "stars": 9207,
     "archived": false
   },
   "apitte": {
@@ -12,7 +12,7 @@
     "archived": false
   },
   "composer": {
-    "stars": 29598,
+    "stars": 29601,
     "archived": false
   },
   "contributte-datagrid": {
@@ -20,7 +20,7 @@
     "archived": false
   },
   "deployer": {
-    "stars": 11139,
+    "stars": 11141,
     "archived": false
   },
   "doctrine-orm": {
@@ -28,15 +28,15 @@
     "archived": false
   },
   "guzzle": {
-    "stars": 23446,
+    "stars": 23445,
     "archived": false
   },
   "laravel": {
-    "stars": 35430,
+    "stars": 35432,
     "archived": false
   },
   "latte": {
-    "stars": 1293,
+    "stars": 1294,
     "archived": false
   },
   "naja": {
@@ -92,7 +92,7 @@
     "archived": false
   },
   "pest": {
-    "stars": 11805,
+    "stars": 11817,
     "archived": false
   },
   "php-cs-fixer": {
@@ -100,15 +100,15 @@
     "archived": false
   },
   "php-spx": {
-    "stars": 2648,
+    "stars": 2649,
     "archived": false
   },
   "phpstan": {
-    "stars": 14182,
+    "stars": 14188,
     "archived": false
   },
   "phpunit": {
-    "stars": 20068,
+    "stars": 20069,
     "archived": false
   },
   "plates": {
@@ -116,23 +116,23 @@
     "archived": false
   },
   "rector": {
-    "stars": 10536,
+    "stars": 10535,
     "archived": false
   },
   "slim": {
-    "stars": 12268,
+    "stars": 12271,
     "archived": false
   },
   "symfony": {
-    "stars": 31478,
+    "stars": 31519,
     "archived": false
   },
   "tracy": {
-    "stars": 1835,
+    "stars": 1836,
     "archived": false
   },
   "twig": {
-    "stars": 8385,
+    "stars": 8389,
     "archived": false
   },
   "xdebug": {
